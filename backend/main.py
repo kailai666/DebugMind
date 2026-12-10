@@ -34,6 +34,9 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "https://debug-mind-fijljlb22-fs-not-ai.vercel.app",
+        "https://debug-mind-8vs0sdp9l-fs-not-ai.vercel.app",
+        "https://debug-mind-git-main-fs-not-ai.vercel.app",
+        "https://debug-mind-chi.vercel.app",
         "http://127.0.0.1:5173",
         "http://localhost:5174",
         "http://127.0.0.1:5174",
